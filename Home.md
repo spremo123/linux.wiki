@@ -1,0 +1,1 @@
+Förklaringar på linuxkommandon 
