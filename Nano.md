@@ -1,0 +1,1 @@
+Nano skriver man text dokument i. det är ett finare gränssnitt med extra funktionalister
