@@ -1,0 +1,1 @@
+apt update och apt upgrade använder man för att uppdatera systemet. y/n använder man för att acceptera innan uppdateringen
