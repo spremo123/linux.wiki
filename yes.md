@@ -1,0 +1,1 @@
+yes använder man för att acceptera saker för att det man vill ska ske, sker
